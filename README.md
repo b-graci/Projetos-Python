@@ -1,11 +1,11 @@
 # Projetos-Python
 
-Scripts e exercícios em **Python**, com foco em automação de tarefas repetitivas — a mesma linha de trabalho que aplico profissionalmente com automação de planilhas, PDFs e rotinas administrativas.
+Scripts e exercícios em **Python** desenvolvidos durante meus estudos de programação e automação — a mesma linha de trabalho que aplico profissionalmente com automação de planilhas, PDFs e rotinas administrativas.
 
 ## O que tem aqui
 
-- **`automacao_excel.py`** — script de automação voltado a planilhas Excel
-- **`exercicio_1.py` / `exercicio_2.py`** — exercícios de lógica e fundamentos da linguagem
+- **`calculadora_simples.py`** — calculadora em Python, exercício de lógica e operações
+- **`desenvolvimento3.py`** e **`Desenvolvimento 5-2.py`** — exercícios de desenvolvimento e fundamentos da linguagem
 
 ## Tecnologias
 
@@ -13,7 +13,7 @@ Scripts e exercícios em **Python**, com foco em automação de tarefas repetiti
 
 ## Como executar
 
-    python automacao_excel.py
+    python calculadora_simples.py
 
 ## Contexto
 
